@@ -5,7 +5,6 @@ toc::[]
 == UI List
    * https://github.com/petehouston/react-ui-framework
    * https://grommet.github.io
-   * http://react-toolbox.com/#/components/time_picker
    * https://javascript.plainenglish.io/10-ui-libraries-to-make-your-react-app-development-faster-8c807bf54781
 
 == China
