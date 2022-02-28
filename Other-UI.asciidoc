@@ -6,6 +6,8 @@ toc::[]
    * https://github.com/petehouston/react-ui-framework
    * https://grommet.github.io
 
+== headlessui
+   * https://headlessui.dev/react/menu
 
 == Pivotal UI
    * https://web.archive.org/web/20200920214624/http://styleguide.cfapps.io/
