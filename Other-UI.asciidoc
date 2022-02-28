@@ -21,3 +21,6 @@ toc::[]
 
 == Awesome
    * https://github.com/enaqx/awesome-react
+
+== Admin UI
+   * https://medium.com/@k.harbuzava/new-react-templates-by-flatlogic-98f405c78787
