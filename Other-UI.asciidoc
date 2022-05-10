@@ -7,6 +7,9 @@ toc::[]
    * https://grommet.github.io
    * https://quasar.dev/
 
+== primereact
+   * https://github.com/primefaces/primereact
+
 == hyperui
    * https://www.hyperui.dev/
 
